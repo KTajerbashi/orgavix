@@ -1,1 +1,17 @@
-<Solution />
+<Solution>
+  <Folder Name="/Documents/" />
+  <Folder Name="/Src/" />
+  <Folder Name="/Src/1.Domain/" />
+  <Folder Name="/Src/2.Application/" />
+  <Folder Name="/Src/3.Infrastructure/" />
+  <Folder Name="/Src/4.EndPoints/">
+    <Project Path="Src/4.EndPoints/Orgavix.WebApi/Orgavix.WebApi.csproj" />
+    <Project Path="Src/4.EndPoints/Orgavix.WebApp/Orgavix.WebApp.csproj" />
+  </Folder>
+  <Folder Name="/Src/5.Host/">
+    <Project Path="Src/5.Host/Orgavix_Solution.AppHost/Orgavix_Solution.AppHost.csproj" />
+    <Project Path="Src/5.Host/Orgavix_Solution.ServiceDefaults/Orgavix_Solution.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/Src/SharedKernel/" />
+  <Folder Name="/Tests/" />
+</Solution>
