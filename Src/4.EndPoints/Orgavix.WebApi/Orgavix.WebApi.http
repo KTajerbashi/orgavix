@@ -1,0 +1,6 @@
+@Orgavix.WebApi_HostAddress = http://localhost:5211
+
+GET {{Orgavix.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
